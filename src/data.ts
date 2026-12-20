@@ -13,10 +13,10 @@ import { ins } from 'framer-motion/client';
 export const timelineExperienceData: TimelineItem[] = [
   {
     id: 1,
-    title: "Software Engineer",
+    title: "Senior Software Engineer",
     role: "Poornam Infovision Pvt. Ltd.",
     date: "Aug 2023 - Present",
-    description: "Currently working in a DevOps-focused role, supporting Azure cloud infrastructure, AKS/Kubernetes workloads, deployments, monitoring, and troubleshooting in a client environment. Hands-on experience with Azure, Kubernetes, Docker, Terraform, CI/CD, Helm, and GitOps practices, with a focus on cloud infrastructure and application deployments. Working with Azure networking, Azure Monitor, Log Analytics, containerized workloads, and automation to improve reliability, scalability, and operational efficiency. Microsoft Certified: Azure Solutions Architect Expert (AZ-305) and Azure Administrator Associate (AZ-104).",
+    description: "Currently working in a DevOps-focused role, specializing in Azure cloud infrastructure and AKS/Kubernetes operations across Development, UAT, and Production environments. Hands-on experience with Terraform, Docker, Helm, CI/CD, and GitOps, along with Azure networking, monitoring, and containerized application deployments. Perform incident investigation and root cause analysis (RCA) using Azure Monitor, Log Analytics, Kubernetes logs, and events, and contribute to Azure cost and resource optimization initiatives. Microsoft Certified: Azure Solutions Architect Expert (AZ-305) and Azure Administrator Associate (AZ-104).",
     skills: ["Azure", "AKS", "Kubernetes", "Docker", "Terraform", "Helm", "Argo CD", "CI/CD", "Azure DevOps", "GitHub Actions", "Jenkins", "Git", "Azure Monitor", "Prometheus", "Grafana", "Linux", "Bash", "Ansible", "AWS"]
   },
   // {
